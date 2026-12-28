@@ -52,11 +52,33 @@ print("la somme est ",somme)
 #for i in range(1, n+1):
    # print(i)'''
 
-def n():
+''' def n():
     for x in range(1,15):
         for y in range(1,x+1):
             print("*",end='')
         print(x)
 for j in range(1,5):
-    print(n()) 
-# tu cherche un solution 
+    print(n())
+# tu cherche un solution
+nams= ["soufain","ali","hiba","maina"]
+nom = str(input("entrer your name :"))
+nams.append(nom)
+for i in range(0,len(nams)):
+    print(nams[i])
+print(nams)
+
+a = "najmi"
+n = len(a)
+print(n) '''
+#------------------------------------------------------
+import json
+
+etudiant = {
+    "nom": "Ahmed",
+    "age": 21
+}
+
+texte = json.dumps(etudiant)
+
+print(texte)
+print(etudiant)
